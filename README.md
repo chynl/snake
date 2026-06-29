@@ -111,3 +111,5 @@ The rewards that the agent receives when interacting with the environment are cr
 ## License
 
 See the [LICENSE](./LICENSE) file for license rights and limitations.
+## pull request 
+snake is good game 
