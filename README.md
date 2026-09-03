@@ -1,5 +1,5 @@
 # Snake
-
+-----
 This project implements two AI algorithms to play the game of [snake](https://en.wikipedia.org/wiki/Snake_(video_game_genre)):
 
 | Algorithm | Example | Average Length* | Success Rate* |
